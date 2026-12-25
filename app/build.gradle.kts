@@ -12,7 +12,7 @@ android {
         minSdk = 24
         targetSdk = 35
         versionCode = 1
-        versionName = "1.0.0"
+        versionName = "1.0"
 
         buildConfigField("String", "GITHUB_OWNER", "\"Bit-manipulators\"")
         buildConfigField("String", "GITHUB_REPO", "\"direct-radio-info\"")
