@@ -4,7 +4,7 @@
         <item name="colorPrimary">#79D1FF</item>
         <item name="colorOnPrimary">#003549</item>
         <item name="colorPrimaryContainer">#004D69</item>
-        <item name="colorOnPrimaryContainer">#C3E8FF</color>
+        <item name="colorOnPrimaryContainer">#C3E8FF</item>
     </style>
 
     <style name="Theme.DirectRadioInfo.Launcher" parent="Theme.DirectRadioInfo">
