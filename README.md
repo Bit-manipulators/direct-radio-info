@@ -1,5 +1,7 @@
 # Direct Radio Info
 
+[![Download Latest Version](https://img.shields.io/badge/Download-Latest%20Version-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Bit-manipulators/direct-radio-info/releases/latest)
+
 A lightweight Android utility that directly opens Android's hidden **Radio Info** (`*#*#4636#*#*` / Phone Information) settings screen immediately when you tap the app icon.
 
 ## Features
