@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DirectRadioInfo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#79D1FF</item>
+        <item name="colorOnPrimary">#003549</item>
+        <item name="colorPrimaryContainer">#004D69</item>
+        <item name="colorOnPrimaryContainer">#C3E8FF</color>
+    </style>
+
+    <style name="Theme.DirectRadioInfo.Launcher" parent="Theme.DirectRadioInfo">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>

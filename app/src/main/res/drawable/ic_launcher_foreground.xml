@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer radio waves -->
+    <path
+        android:pathData="M44.3,30.2 A14.5,14.5 0 0,0 44.3,51.8"
+        android:strokeWidth="2.8"
+        android:strokeColor="#7DD3FC"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M63.7,30.2 A14.5,14.5 0 0,1 63.7,51.8"
+        android:strokeWidth="2.8"
+        android:strokeColor="#7DD3FC"
+        android:strokeLineCap="round" />
+
+    <!-- Inner radio waves -->
+    <path
+        android:pathData="M48.0,35.0 A8.5,8.5 0 0,0 48.0,47.0"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M60.0,35.0 A8.5,8.5 0 0,1 60.0,47.0"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Tower structure -->
+    <path
+        android:pathData="M54,44.5 L54,74"
+        android:strokeWidth="2.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M54,44.5 L43,74 M54,44.5 L65,74"
+        android:strokeWidth="3.0"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M48.5,58 L59.5,58 M45.5,67 L62.5,67"
+        android:strokeWidth="2.4"
+        android:strokeColor="#BAE6FD"
+        android:strokeLineCap="round" />
+
+    <!-- Emitter node -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,41m-4.2,0a4.2,4.2 0,1 1,8.4 0a4.2,4.2 0,1 1,-8.4 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,41m-2.4,0a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+</vector>

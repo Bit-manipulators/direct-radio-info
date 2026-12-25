@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Direct Radio Info</string>
+    <string name="title_updates">App Updates</string>
+
+    <string name="shortcut_updates_short">Updates</string>
+    <string name="shortcut_updates_long">Check for app updates</string>
+
+    <string name="notification_channel_updates_name">App Updates</string>
+    <string name="notification_channel_updates_desc">Notifies when a new release of Direct Radio Info is available on GitHub.</string>
+    <string name="notification_update_title">Update available: v%1$s</string>
+    <string name="notification_update_body">Direct Radio Info v%1$s is available on GitHub. Tap to view and download.</string>
+    <string name="action_download">Download</string>
+
+    <string name="fallback_title">Radio Info Blocked</string>
+    <string name="fallback_message">Your device manufacturer or Android build restricts third-party apps from directly opening the hidden Radio Info screen.\n\nYou can retry, dial *#*#4636#*#* in the Phone app, or open Mobile Network Settings below.</string>
+    <string name="btn_retry_radio_info">Retry Radio Info</string>
+    <string name="btn_open_dialer">Open Dialer (*#*#4636#*#*)</string>
+    <string name="btn_network_settings">Mobile Network Settings</string>
+    <string name="btn_check_updates">Check for Updates</string>
+
+    <string name="toast_code_copied">Copied *#*#4636#*#* to clipboard</string>
+    <string name="toast_dialer_unavailable">Could not open dialer</string>
+    <string name="toast_settings_unavailable">Could not open settings</string>
+    <string name="toast_browser_unavailable">No browser found to open link</string>
+    <string name="toast_radio_info_blocked">Radio Info is restricted by this device ROM</string>
+
+    <string name="label_installed_version">Installed version: v%1$s</string>
+    <string name="status_checking_updates">Checking for updates…</string>
+    <string name="status_checking_updates_desc">Contacting GitHub Releases for Bit-manipulators/direct-radio-info.</string>
+    <string name="status_up_to_date">You are up to date</string>
+    <string name="status_up_to_date_with_version">Latest release on GitHub is v%1$s.</string>
+    <string name="status_no_releases_yet">No published releases were found yet on GitHub.</string>
+    <string name="status_update_available">Update available: v%1$s</string>
+    <string name="status_update_available_desc">%1$s is ready to download from GitHub.</string>
+    <string name="status_check_failed">Update check failed</string>
+
+    <string name="btn_download_update">Download Update</string>
+    <string name="btn_check_again">Check Again</string>
+    <string name="btn_open_radio_info">Open Radio Info</string>
+
+    <string name="notif_banner_title">Update notifications are off</string>
+    <string name="notif_banner_desc">Allow notifications so the app can alert you when a future update is released.</string>
+    <string name="btn_enable_notifications">Enable Notifications</string>
+</resources>
